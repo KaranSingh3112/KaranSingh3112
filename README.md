@@ -105,15 +105,39 @@ An AI-powered interview preparation platform designed to help candidates practic
 
 ---
 
+
 ## 📊 GitHub Statistics
 
+<!-- Contribution Calendar -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KaranSingh3112&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KaranSingh3112&theme=tokyonight&hide_border=true" height="165" />
+  <img
+    src="https://ghchart.rshah.org/409ba5/KaranSingh3112"
+    alt="Karan Singh's GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
 
+<!-- GitHub Stats -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranSingh3112&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=KaranSingh3112&show_icons=true&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://streak-stats.demolab.com/?user=KaranSingh3112&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="GitHub Streak"
+  />
+</p>
+
+<!-- Top Languages -->
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranSingh3112&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="Most Used Languages"
+  />
 </p>
 
 ---
