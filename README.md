@@ -108,14 +108,16 @@ An AI-powered interview preparation platform designed to help candidates practic
 
 ## 📊 GitHub Statistics
 
-<!-- Contribution Calendar -->
+## 📊 GitHub Contributions
+
 <p align="center">
   <img
-    src="https://ghchart.rshah.org/409ba5/KaranSingh3112"
+    src="https://ghchart.rshah.org/KaranSingh3112"
     alt="Karan Singh's GitHub Contribution Graph"
     width="100%"
   />
 </p>
+
 
 <!-- GitHub Stats -->
 <p align="center">
