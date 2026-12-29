@@ -80,10 +80,6 @@ A property listing app with authentication, authorization, full CRUD and cloud i
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/2ea44f/KaranSingh3112" width="100%" alt="Karan's green contribution graph" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KaranSingh3112/KaranSingh3112/output/snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/KaranSingh3112/KaranSingh3112/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
